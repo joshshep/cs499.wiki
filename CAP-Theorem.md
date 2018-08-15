@@ -11,6 +11,12 @@ All 3 are desired for ACID databases (e.g. billing info, commercial transaction 
 * Isolated - uncommitted transactions are isolated from each other
 * Durable - once a transaction is committed it is permanent
 
+### Intuitive explanation
+The easiest way to understand CAP is to think of two nodes on opposite sides of a partition. 
+* AP: Allowing at least one node to update state will cause the nodes to become inconsistent, thus forfeiting C
+* CP: If the choice is to preserve consistency, one side of the partition must act as if it is unavailable, thus forfeiting A
+* CA: Only when nodes communicate is it possible to preserve both consistency and availability, thereby forfeiting P.
+
 ### Asynchronous models
 If no clocks are available, it is impossible to provide consistent data even allowing stale data to be returned when messages are lost.
 
