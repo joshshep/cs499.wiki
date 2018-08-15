@@ -23,6 +23,11 @@ If no clocks are available, it is impossible to provide consistent data even all
 ### Partially synchronous models
 It is possible to achieve a practical compromise between consistency and availability. So most real-world systems settle for returning most of the data, most of the time.
 
+### ACID vs. BASE
+* ACID properties focus on consistency and are the traditional approach of databases
+* The goal of BASE is to capture the emerging design approaches for high availability and to make explicit both the choice and the spectrum
+* Modern large-scale wide-area systems, including the cloud, use a mix of both approaches.
+
 CAP criticism: [blog](http://dbmsmusings.blogspot.com/2010/04/problems-with-cap-and-yahoos-little.html) || [paper](http://cs-www.cs.yale.edu/homes/dna/papers/abadi-pacelc.pdf)
 
 
