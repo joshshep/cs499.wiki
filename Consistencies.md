@@ -11,3 +11,5 @@ As a result, we developed
 * Programming languages to deal with consistency
 * Data objects
 * Data flows
+
+![blah](https://github.com/joshshep/cs499/blob/master/hierarchy_of_nontransactional_consistency_models.png)
