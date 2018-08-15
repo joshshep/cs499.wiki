@@ -1,0 +1,1 @@
+[Trading Consistency for Availability in Distributed Systems](https://ecommons.cornell.edu/handle/1813/7235)
