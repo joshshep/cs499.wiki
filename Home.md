@@ -2,7 +2,7 @@ Welcome to the cs499 (Advanced Distributed Computing) wiki!
 # Getting Started
 
 ### Tools used
-| Name | Desc  |
+| Name | Description  |
 | ------------ | --------------- |
 | [Zotero](https://www.zotero.org/download/) | Research paper manager |
 |  [Google Hangouts](https://hangouts.google.com/) | Communication platform |
