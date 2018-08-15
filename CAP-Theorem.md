@@ -36,6 +36,7 @@ It is possible to achieve a practical compromise between consistency and availab
 * Basically Available
 * Soft state
 * Eventually consistent
+
 *Soft state* and *eventual consistency* are techniques that work well in the presence of partitions and thus promote availability.
 
 In practical modern implementations, partitions are rare and we have almost perfect availability and consistency.
