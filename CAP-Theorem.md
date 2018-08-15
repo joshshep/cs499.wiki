@@ -32,7 +32,7 @@ It is possible to achieve a practical compromise between consistency and availab
 * The goal of BASE is to capture the emerging design approaches for high availability and to make explicit both the choice and the spectrum
 * Modern large-scale wide-area systems, including the cloud, use a mix of both approaches.
 
-BASE
+### BASE
 * Basically Available
 * Soft state
 * Eventually consistent
