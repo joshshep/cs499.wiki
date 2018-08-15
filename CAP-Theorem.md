@@ -11,6 +11,8 @@ All 3 are desired for ACID databases (e.g. billing info, commercial transaction 
 * Isolated - uncommitted transactions are isolated from each other
 * Durable - once a transaction is committed it is permanent
 
+
+
 ### Intuitive explanation
 The easiest way to understand CAP is to think of two nodes on opposite sides of a partition
 * AP: Allowing at least one node to update state will cause the nodes to become inconsistent, thus forfeiting C
@@ -29,6 +31,12 @@ It is possible to achieve a practical compromise between consistency and availab
 * ACID properties focus on consistency and are the traditional approach of databases
 * The goal of BASE is to capture the emerging design approaches for high availability and to make explicit both the choice and the spectrum
 * Modern large-scale wide-area systems, including the cloud, use a mix of both approaches.
+
+BASE
+* Basically Available
+* Soft state
+* Eventually consistent
+*Soft state* and *eventual consistency* are techniques that work well in the presence of partitions and thus promote availability.
 
 In practical modern implementations, partitions are rare and we have almost perfect availability and consistency.
 
