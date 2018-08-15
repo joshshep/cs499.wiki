@@ -8,8 +8,10 @@ In recent years, the rise of commercial Internet-scale wide-area computing cause
 As a result, we developed 
 * weak consistency
 * eventual consistency
-* Programming languages to deal with consistency
-* Data objects
-* Data flows
+* Particular programming languages to deal with consistency
+* Particular data objects
+* Particular data flows
 
-![blah](https://github.com/joshshep/cs499/blob/master/hierarchy_of_nontransactional_consistency_models.png)
+### Hierarchy of non-transactional consistency models
+![Hierarchy of non-transactional consistency models](https://github.com/joshshep/cs499/blob/master/hierarchy_of_nontransactional_consistency_models.png)
+
