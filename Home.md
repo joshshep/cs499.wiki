@@ -1,4 +1,5 @@
 Welcome to the cs499 (Advanced Distributed Computing) wiki!
+# Getting Started
 
 ### Tools used
 | Name | Desc  |
