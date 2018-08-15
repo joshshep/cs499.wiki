@@ -1,7 +1,7 @@
 [Brewer's conjecture and the feasibility of consistent, available, partition-tolerant web services](https://dl.acm.org/citation.cfm?id=564601)
 
 It is impossible for a web service to provide the following guarantees:
-* Consistency
+* Consistency (i.e. equivalence to having a single up-to-date copy of the data)
 * Availability
 * Partition-tolerance
 
@@ -12,7 +12,7 @@ All 3 are desired for ACID databases (e.g. billing info, commercial transaction 
 * Durable - once a transaction is committed it is permanent
 
 ### Intuitive explanation
-The easiest way to understand CAP is to think of two nodes on opposite sides of a partition. 
+The easiest way to understand CAP is to think of two nodes on opposite sides of a partition
 * AP: Allowing at least one node to update state will cause the nodes to become inconsistent, thus forfeiting C
 * CP: If the choice is to preserve consistency, one side of the partition must act as if it is unavailable, thus forfeiting A
 * CA: Only when nodes communicate is it possible to preserve both consistency and availability, thereby forfeiting P.
@@ -23,12 +23,14 @@ If no clocks are available, it is impossible to provide consistent data even all
 ### Partially synchronous models
 It is possible to achieve a practical compromise between consistency and availability. So most real-world systems settle for returning most of the data, most of the time.
 
-[CAP Twelve Years Later: How the "Rules" Have Changed](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed) - Eric Brewer
+[CAP Twelve Years Later: How the "Rules" Have Changed](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed) - Eric Brewer (2012)
 
 ### ACID vs. BASE
 * ACID properties focus on consistency and are the traditional approach of databases
 * The goal of BASE is to capture the emerging design approaches for high availability and to make explicit both the choice and the spectrum
 * Modern large-scale wide-area systems, including the cloud, use a mix of both approaches.
+
+In practical modern implementations, partitions are rare and we have almost perfect availability and consistency.
 
 CAP criticism: [blog](http://dbmsmusings.blogspot.com/2010/04/problems-with-cap-and-yahoos-little.html) || [paper](http://cs-www.cs.yale.edu/homes/dna/papers/abadi-pacelc.pdf)
 
