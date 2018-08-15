@@ -5,7 +5,7 @@ It is impossible for a web service to provide the following guarantees:
 * Availability
 * Partition-tolerance
 
-ACID databases (e.g. billing info, commercial transaction records)
+All 3 are desired for ACID databases (e.g. billing info, commercial transaction records)
 * Atomic - operations commit or fail in their entirety
 * Consistent - transactions never observe or result in inconsistent data
 * Isolated - uncommitted transactions are isolated from each other
