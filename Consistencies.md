@@ -15,3 +15,8 @@ As a result, we developed
 ### Hierarchy of non-transactional consistency models
 ![Hierarchy of non-transactional consistency models](https://github.com/joshshep/cs499/blob/master/hierarchy_of_nontransactional_consistency_models.png)
 
+### Eventual consistency properties
+* *Eventual delivery* - if some correct replica appleis a write operation *op*, *op* is eventually applied by all correct replicas
+* *Convergence* - all correct replicas that have applied the same write operations eventually reach an equivalent state
+* *Termination* - all operations complete
+
