@@ -1,3 +1,10 @@
 [Distributed Systems: Concepts and Design](http://www.gecg.in/papers/ds5thedn.pdf)
 
-# Ch18 Replication
+## Applying a single operation to a collection of replicated objects
+
+## Fault-tolerance
+### Correctness criteria of linearizability and sequential consistency
+
+### Approaches
+* Passive (primary-backup) replication - clients communicate with a distinguished replica
+* Active replication - in which clients communicate by multicast with all replicas
