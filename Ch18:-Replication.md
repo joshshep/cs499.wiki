@@ -8,3 +8,5 @@ Notes on chapter 18 taken from [Distributed Systems: Concepts and Design. 5th Ed
 ### Approaches
 * Passive (primary-backup) replication - clients communicate with a distinguished replica
 * Active replication - in which clients communicate by multicast with all replicas
+
+## Case studies
