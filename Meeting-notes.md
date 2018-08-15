@@ -3,7 +3,7 @@
 * Snapshots not working in Zotero?
 * Some sites not saving .pdf's in Zotero: e.g [A review of experiences with reliable multicast (wiley)](https://onlinelibrary.wiley.com/doi/pdf/10.1002/%28SICI%291097-024X%2819990725%2929%3A9%3C741%3A%3AAID-SPE259%3E3.0.CO%3B2-I)
 * Image of various consistencies
-* Cons of considering CAP
+* Cons of considering CAP [CAP Twelve Years Later: How the "Rules" Have Changed](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed) - Eric Brewer (2012)
 
 
 ## August 10th, 2018
