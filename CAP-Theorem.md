@@ -9,7 +9,7 @@ CAP criticism: [blog](http://dbmsmusings.blogspot.com/2010/04/problems-with-cap-
 ### Ken Birman
 * [school page](http://www.cs.cornell.edu/ken/)
 * [ds course page](http://www.cs.cornell.edu/courses/cs6465/2017fa/)
-* [blog] (http://thinkingaboutdistributedsystems.blogspot.com/)
+* [blog](http://thinkingaboutdistributedsystems.blogspot.com/)
 
 [Trading Consistency for Availability in Distributed Systems](https://ecommons.cornell.edu/handle/1813/7235)
 
