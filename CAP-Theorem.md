@@ -23,6 +23,8 @@ If no clocks are available, it is impossible to provide consistent data even all
 ### Partially synchronous models
 It is possible to achieve a practical compromise between consistency and availability. So most real-world systems settle for returning most of the data, most of the time.
 
+[CAP Twelve Years Later: How the "Rules" Have Changed](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed) - Eric Brewer
+
 ### ACID vs. BASE
 * ACID properties focus on consistency and are the traditional approach of databases
 * The goal of BASE is to capture the emerging design approaches for high availability and to make explicit both the choice and the spectrum
@@ -40,5 +42,3 @@ CAP criticism: [blog](http://dbmsmusings.blogspot.com/2010/04/problems-with-cap-
 [Trading Consistency for Availability in Distributed Systems](https://ecommons.cornell.edu/handle/1813/7235)
 
 [Consistency in Non-Transactional Distributed Storage Systems](https://dl.acm.org/citation.cfm?id=2926965)
-
-[CAP Twelve Years Later: How the "Rules" Have Changed](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed) - Eric Brewer
