@@ -3,6 +3,10 @@ Notes on chapter 18 taken from [Distributed Systems: Concepts and Design. 5th Ed
 
 <!-- toc -->
 
+- [Benefits of replication](#benefits-of-replication)
+  * [Performance enhancement](#performance-enhancement)
+  * [Increased availability](#increased-availability)
+  * [Fault tolerance](#fault-tolerance)
 - [Applying a single operation to a collection of replicated objects](#applying-a-single-operation-to-a-collection-of-replicated-objects)
 - [Fault-tolerance](#fault-tolerance)
   * [Correctness criteria of linearizability and sequential consistency](#correctness-criteria-of-linearizability-and-sequential-consistency)
