@@ -11,6 +11,12 @@ All 3 are desired for ACID databases (e.g. billing info, commercial transaction 
 * Isolated - uncommitted transactions are isolated from each other
 * Durable - once a transaction is committed it is permanent
 
+### Asynchronous models
+If no clocks are available, it is impossible to provide consistent data even allowing stale data to be returned when messages are lost.
+
+### Partially synchronous models
+It is possible to achieve a practical compromise between consistency and availability. So most real-world systems settle for returning most of the data, most of the time.
+
 CAP criticism: [blog](http://dbmsmusings.blogspot.com/2010/04/problems-with-cap-and-yahoos-little.html) || [paper](http://cs-www.cs.yale.edu/homes/dna/papers/abadi-pacelc.pdf)
 
 
