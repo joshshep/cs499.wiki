@@ -5,6 +5,7 @@
 * Image of various consistencies
 * Cons of considering CAP [CAP Twelve Years Later: How the "Rules" Have Changed](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed) - Eric Brewer (2012)
 * Why IEEE/ACM
+* Trading consistency for availability - Birman
 
 
 ## August 10th, 2018
