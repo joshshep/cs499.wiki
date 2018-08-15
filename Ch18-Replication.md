@@ -12,18 +12,17 @@ Notes on chapter 18 taken from [Distributed Systems: Concepts and Design. 5th Ed
 - [Logical object](#logical-object)
 - [Replica manager](#replica-manager)
 - [Applying a single operation to a collection of replicated objects](#applying-a-single-operation-to-a-collection-of-replicated-objects)
-  * [Request](#request)
-  * [Coordination](#coordination)
-  * [Execution](#execution)
-  * [Agreement](#agreement)
-  * [Response](#response)
 - [Fault-tolerance](#fault-tolerance)
 - [Correctness criteria](#correctness-criteria)
   * [Linearizability](#linearizability)
   * [Sequential consistency](#sequential-consistency)
   * [Passive (primary-backup) replication](#passive-primary-backup-replication)
   * [Active replication](#active-replication)
-- [Case studies](#case-studies)
+- [Transactions with replicated data](#transactions-with-replicated-data)
+  * [read-one/write-all](#read-onewrite-all)
+  * [Available copies with validation](#available-copies-with-validation)
+  * [Quorum consensus](#quorum-consensus)
+  * [Virtual partition](#virtual-partition)
 
 <!-- tocstop -->
 
@@ -63,26 +62,30 @@ Assume all actions taken are recoverable.
 
 In general, we have these five phases in the performance of a single request on replicas
 
-  ### Request
-  * either : the front-end communicates with a single replica manager, which then communicates with other replica managers
-  * or : the front-end multicasts the request to the replica managers
+  1. Request
+      * either : the front-end communicates with a single replica manager, which then communicates with other replica managers
+      * or : the front-end multicasts the request to the replica managers
 
-  ### Coordination
-  Replica managers agree on whether the request should be applied and conditionally, its order relative to other requests.
+  2. Coordination
 
-  All types of ordering defined for multicast also apply to requrest handling i.e.
-  * FIFO ordering - Most applications require this
-  * Causal ordering
-  * Total ordering
+      Replica managers agree on whether the request should be applied and conditionally, its order relative to other requests.
 
-  ### Execution
-  This is done tentatively i.e. it can be undone
+      All types of ordering defined for multicast also apply to requrest handling i.e.
+      * FIFO ordering - Most applications require this
+      * Causal ordering
+      * Total ordering
 
-  ### Agreement
-  e.g. in a transactional system, the replica managers may collectively agree to abort or commit the transation at this stage
+  3. Execution
 
-  ### Response
-  1+ managers reponds to the front-end
+      This is done tentatively i.e. it can be undone
+
+  4. Agreement
+
+      e.g. in a transactional system, the replica managers may collectively agree to abort or commit the transation at this stage
+
+  5. Response
+
+      1+ managers reponds to the front-end
 
 ## Fault-tolerance
 
@@ -105,9 +108,32 @@ Linearizable implies sequentially consistent. The converse is not necessarily tr
   Think: this is similar to shuffling together serveral packs of cards so that they intermingled in sucha a way as to preserve the original order of each pack
 
 ###  Passive (primary-backup) replication
-Clients communicate with a distinguished replica
+Clients communicate with a distinguished replica. Cannot tolerate Byzantine failures
 
 ### Active replication
 Clients communicate by multicast with all replicas
 
-## Case studies
+## Transactions with replicated data
+Replications Schemes
+### read-one/write-all
+  a simple replication scheme in which read operations are performed by a single replica manager and write oeprations are performed by all of them
+  
+  This is impractical since it cannot be carried out if managers are unavailable (because of a crash or comm. failure).
+
+The below replication schemes work correctly when managers are divided into subgroups by network partition
+### Available copies with validation
+  The *Available copies* scheme is that a client's read request on a logical object may be performed by any availabe replcia manager but an update requenst must be performed by all available replica managers in the group (assuming they have a replica of the associated object)
+
+
+  available copies replication is applied in each partition. Validation procedures and inconsistencies are resolved when partitions are repaired
+
+  We can use *version vectors* to validate conflicts between pairs of write operations. Cannot resolve read-write conflicts
+### Quorum consensus
+  Require that operations can be carried out within only one of the partitions.
+  A subgroup must have a quorum (i.e. be large enough) in order to be allowed to continue providing a service. When a paritition is repaired, managers get up-to-date via recovery procedures
+
+### Virtual partition
+  Combining the two previous methods, if a virtual parition has a quorum, it can use available copies replication.
+
+  The available copies algorithm is less expensive for read operations.
+
