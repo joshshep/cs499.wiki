@@ -105,7 +105,7 @@ Linearizable implies sequentially consistent. The converse is not necessarily tr
 
   Does not require absolute time
 
-  Think: this is similar to shuffling together serveral packs of cards so that they intermingled in sucha a way as to preserve the original order of each pack
+  Think: this is similar to shuffling together serveral packs of cards so that they intermingle in such a way as to preserve the original order of each pack
 
 ###  Passive (primary-backup) replication
 Clients communicate with a distinguished replica. Cannot tolerate Byzantine failures
