@@ -5,7 +5,11 @@ It is impossible for a web service to provide the following guarantees:
 * Availability
 * Partition-tolerance
 
-
+ACID databases (e.g. billing info, commercial transaction records)
+* Atomic - operations commit or fail in their entirety
+* Consistent - transactions never observe or result in inconsistent data
+* Isolated - uncommitted transactions are isolated from each other
+* Durable - once a transaction is committed it is permanent
 
 [A Review of Experiences with Reliable Multicast](https://onlinelibrary.wiley.com/doi/pdf/10.1002/%28SICI%291097-024X%2819990725%2929%3A9%3C741%3A%3AAID-SPE259%3E3.0.CO%3B2-I)
 
