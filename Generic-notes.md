@@ -21,3 +21,4 @@ Library for coordinating distributed actions.
 ### MapReduce and Dremel
 
 ## [Hogwild!: A Lock-Free Approach to Parallelizing Stochastic Gradient Descent (pdf)](https://arxiv.org/pdf/1106.5730.pdf)
+
