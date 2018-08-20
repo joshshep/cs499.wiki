@@ -14,7 +14,7 @@
 * [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
 * MapReduce
 * Dynamo
-
+* [End-to-end](https://dl.acm.org/citation.cfm?id=357402)
 
 
 ## August 15th, 2018
