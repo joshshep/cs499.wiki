@@ -12,7 +12,7 @@
 * FLP
 * PAXOS
 * [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
-*
+* MapReduce
 
 
 
