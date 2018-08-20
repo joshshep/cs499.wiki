@@ -1,5 +1,6 @@
 ## August 20th, 2018
 ### Pre-meeting discussion points
+* Derecho
 * 
 
 ## August 15th, 2018
