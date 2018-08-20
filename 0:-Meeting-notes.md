@@ -14,8 +14,8 @@
 * Gossip
 * [Paxos Made Simple](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
 * [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
-* MapReduce: "Functional" computing for big datasets
-* Google File System
+* MapReduce: "Functional" computing for big datasets. Hadoop implementation
+* [Google File System](https://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf)
 * BigTable
 * [TAO: Facebook's Distributed Data Store for the Social Graph](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 * [End-to-end](https://dl.acm.org/citation.cfm?id=357402)
