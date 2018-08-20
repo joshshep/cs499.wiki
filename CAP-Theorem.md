@@ -37,7 +37,7 @@ It is possible to achieve a practical compromise between consistency and availab
 * Soft state
 * Eventually consistent
 
-# EXT (not in this last paper) 5142 first slide deck
+# EXT (not in this last paper) 5412 first slide deck
 *FLP* - A theorem that says it is impossible to guarantee "live" fault-tolerance in asynchronous systems (here, "live" ≡ certain to make progress)
 *Soft state* and *eventual consistency* are techniques that work well in the presence of partitions and thus promote availability.
 
