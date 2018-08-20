@@ -3,7 +3,7 @@
 * Derecho
 * [Birman's CS 5412 (cloud computing) slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/Syllabus.htm)
 * Gossip
-* Distributed hash tables (key-value store) ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IV%20-%20Overlay%20Networks.pdf))
+* Distributed hash tables (key-value store) ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IV%20-%20Overlay%20Networks.pdf)) - Dynamo
   * CAN
   * Chord
   * Kelips
