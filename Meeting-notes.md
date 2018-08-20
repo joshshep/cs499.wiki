@@ -7,6 +7,15 @@
 * Why IEEE/ACM
 * Trading consistency for availability - Birman
 
+### Post-meeting TODO
+* Log hours
+* Find Birman's slides
+* Wrap up consistencies
+* Skim through topics & pick-and-choose
+  * Ken
+  * Werg
+  * Ken's class
+
 
 ## August 10th, 2018
 
