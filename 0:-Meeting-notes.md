@@ -3,14 +3,14 @@
 * [Birman's CS 5412 (cloud computing) slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/Syllabus.htm)
 * Distributed hash tables (key-value store) ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IV%20-%20Overlay%20Networks.pdf)) - Dynamo
   * Content Addressable Network (CAN) - Cartesian grid
-  * [Chord](https://dl.acm.org/citation.cfm?id=383071) - kind of binary search along ring
+  * [Chord](https://dl.acm.org/citation.cfm?id=383071) - kind of binary search along ring, finger tables
   * Dynamo (Amazon)
 * Dynamo: Amazon's shopping cart (version of Chord)
   * [Vogels' blog about dynamo](https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html)
   * [Dynamo: Amazon's Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 * BASE vs ACID ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IX%20-%20BASE%20versus%20ACID.pdf))
-* CAP vs FLP
-* Derecho
+* CAP theorem vs FLP theorem
+* [Derecho](http://www.cs.cornell.edu/ken/derecho.pdf)
 * Gossip
 * PAXOS
 * [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
