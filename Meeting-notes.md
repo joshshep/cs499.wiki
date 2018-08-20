@@ -11,6 +11,8 @@
 * BASE vs ACID ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IX%20-%20BASE%20versus%20ACID.pdf))
 * FLP
 * PAXOS
+* [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
+*
 
 
 
