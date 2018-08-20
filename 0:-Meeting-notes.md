@@ -3,7 +3,7 @@
 * [Birman's CS 5412 (cloud computing) slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/Syllabus.htm)
 * Distributed hash tables (key-value store) ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IV%20-%20Overlay%20Networks.pdf)) - Dynamo
   * Content Addressable Network (CAN) - Cartesian grid
-  * Chord - binary search along ring
+  * [Chord](https://dl.acm.org/citation.cfm?id=383071) - kind of binary search along ring
   * Dynamo (Amazon)
 * Dynamo: Amazon's shopping cart (version of Chord)
   * [Vogels' blog about dynamo](https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html)
