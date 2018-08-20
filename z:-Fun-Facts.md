@@ -2,5 +2,4 @@
 
 ### [The Apocalypse of Two Elephants](https://groups.csail.mit.edu/ana/People/DDC/Apocalypse.html)
 
-### [Network Neutrality:
-Words of Power and 800-Pound Gorillas](https://groups.csail.mit.edu/ana/Publications/PubPDFs/Network-Neutrality-Words%20of%20Power%20and%20800-Pound%20Gorillas.pdf)
+### [Network Neutrality: Words of Power and 800-Pound Gorillas](https://groups.csail.mit.edu/ana/Publications/PubPDFs/Network-Neutrality-Words%20of%20Power%20and%20800-Pound%20Gorillas.pdf)
