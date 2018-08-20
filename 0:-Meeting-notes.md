@@ -28,7 +28,7 @@
 * Trading consistency for availability - Birman
 
 ### Post-meeting TODO
-* Log hours
+* Keep track of hours
 * Find Birman's slides
 * Wrap up consistencies
 * Skim through topics & pick-and-choose
