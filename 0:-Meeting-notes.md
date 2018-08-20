@@ -18,7 +18,7 @@
 * [Google File System](https://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf)
 * BigTable
 * [TAO: Facebook's Distributed Data Store for the Social Graph](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
-* [End-to-end](https://dl.acm.org/citation.cfm?id=357402)
+* [End-to-end system design](https://dl.acm.org/citation.cfm?id=357402)
 * Elasticsearch
 * Google ([architecture](http://infolab.stanford.edu/~backrub/google.html)): [PageRank](http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf)
 
