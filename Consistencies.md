@@ -1,4 +1,4 @@
-[Consistency in Non-Transactional Distributed Storage Systems (2016)](https://dl.acm.org/citation.cfm?id=2926965)
+# [Consistency in Non-Transactional Distributed Storage Systems (2016)](https://dl.acm.org/citation.cfm?id=2926965)
 
 Overview of more than 50 different consistency notions, ranging from linearizability to eventual and weak consistency. Defines previous definitions especially where ambiguous.
 
