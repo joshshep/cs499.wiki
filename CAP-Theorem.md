@@ -37,15 +37,19 @@ It is possible to achieve a practical compromise between consistency and availab
 * Soft state
 * Eventually consistent
 
-# EXT (not in this last paper) 5412 first slide deck
-*FLP* - A theorem that says it is impossible to guarantee "live" fault-tolerance in asynchronous systems (here, "live" ≡ certain to make progress)
 *Soft state* and *eventual consistency* are techniques that work well in the presence of partitions and thus promote availability.
+
+# 5412 first slide deck
+*FLP* - A theorem that says it is impossible to guarantee "live" fault-tolerance in asynchronous systems (here, "live" ≡ certain to make progress)
+
 
 The cloud is "inconsistent by design" in order to overcome availability
 
 ### *aaS
 *Infrastructure as a Service* - cloud vendor rents you some hardware (e.g. EC2)
+
 *Software as a Service* - cloud vendor runs some software that you use remotely (e.g. salesforce.com)
+
 *Platform as a Service* - cloud vendor creates a sophisticated platform (typically a software environment) and runs your custom solution elastically (e.g. Heroku)
 
 In practical modern implementations, partitions are rare and we have almost perfect availability and consistency.
