@@ -12,8 +12,11 @@
 * FLP
 * PAXOS
 * [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
-* MapReduce
-* Dynamo
+* MapReduce: "Functional" computing for big datasets
+* Google File System
+* BigTable
+* Dynamo: Amazon's shopping cart (version of Chord)
+* TAO: Facebook's Distributed Data Store for the Social Graph
 * [End-to-end](https://dl.acm.org/citation.cfm?id=357402)
 * Elasticsearch
 * Google ([architecture](http://infolab.stanford.edu/~backrub/google.html)): [PageRank](http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf)
