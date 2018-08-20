@@ -13,7 +13,7 @@
 * Wrap up consistencies
 * Skim through topics & pick-and-choose
   * Ken
-  * Werg
+  * Vogels
   * Ken's class
 
 
