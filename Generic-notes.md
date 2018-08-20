@@ -14,8 +14,9 @@ Library for coordinating distributed actions.
 * supports state machine replication within shards
 * provides mechanisms that assist in restart after failures
 
-## MapReduce and [Dremel](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/36632.pdf)
+## [Dremel: Interactive Analysis of Web-Scale Datasets](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/36632.pdf)
 
 *in situ* - ability to access data 'in place', e.g., in a distrubted file system (e.g., GFS) or another storage layer (e.g., Bigtable)
 
+### MapReduce and Dremel
 
