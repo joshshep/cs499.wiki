@@ -16,6 +16,7 @@
 * Dynamo
 * [End-to-end](https://dl.acm.org/citation.cfm?id=357402)
 * Elastic search
+* PageRank
 
 ## August 15th, 2018
 ### Pre-meeting discussion points
