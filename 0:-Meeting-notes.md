@@ -25,6 +25,12 @@
 * Elasticsearch
 * Gossip
 
+### Post
+* wrath on paxos
+* understandable consensus
+* Birman's gossip paper - have to hear from everyone, bimodal multicast
+  * tocs - transactions on computing systems (spend an afternoon in 2 weeks)
+
 ## August 15th, 2018
 ### Pre-meeting discussion points
 * Snapshots not working in Zotero?
