@@ -15,6 +15,7 @@
 * [Paxos Made Simple](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
 * [TAO: Facebook's Distributed Data Store for the Social Graph](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 * MapReduce: "Functional" computing for big datasets. Hadoop implementation
+* MapReduce and [Dremel](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/36632.pdf)
 * [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
 * CAP theorem vs FLP theorem
 * [Derecho](http://www.cs.cornell.edu/ken/derecho.pdf)
