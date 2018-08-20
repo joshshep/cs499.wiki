@@ -4,6 +4,10 @@
 * Distributed hash tables (key-value store) ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IV%20-%20Overlay%20Networks.pdf)) - Dynamo
   * Content Addressable Network (CAN) - Cartesian grid
   * Chord - binary search along ring
+  * Dynamo (Amazon)
+* Dynamo: Amazon's shopping cart (version of Chord)
+  * [Vogels' blog about dynamo](https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html)
+  * [Dynamo: Amazon's Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 * BASE vs ACID ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IX%20-%20BASE%20versus%20ACID.pdf))
 * CAP vs FLP
 * Derecho
@@ -13,9 +17,6 @@
 * MapReduce: "Functional" computing for big datasets
 * Google File System
 * BigTable
-* Dynamo: Amazon's shopping cart (version of Chord)
-  * [Vogels' blog about dynamo](https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html)
-  * [Dynamo: Amazon's Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 * [TAO: Facebook's Distributed Data Store for the Social Graph](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 * [End-to-end](https://dl.acm.org/citation.cfm?id=357402)
 * Elasticsearch
