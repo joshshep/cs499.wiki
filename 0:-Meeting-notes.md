@@ -9,6 +9,8 @@
   * [Vogels' blog about dynamo](https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html)
   * [Dynamo: Amazon's Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 * BASE vs ACID ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IX%20-%20BASE%20versus%20ACID.pdf))
+  * ACID - A model for correct behavior of databases
+  * BASE -  goal is to promote rapid responses (increase concurrency; decrease rigidity)
 * CAP theorem vs FLP theorem
 * [Derecho](http://www.cs.cornell.edu/ken/derecho.pdf)
 * Gossip
