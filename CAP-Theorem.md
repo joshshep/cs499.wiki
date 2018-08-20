@@ -27,7 +27,7 @@ It is possible to achieve a practical compromise between consistency and availab
 
 [CAP Twelve Years Later: How the "Rules" Have Changed](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed) - Eric Brewer (2012)
 
-### ACID vs. BASE
+### ACID vs. BASE (opposites)
 * ACID properties focus on consistency and are the traditional approach of databases
 * The goal of BASE is to capture the emerging design approaches for high availability and to make explicit both the choice and the spectrum
 * Modern large-scale wide-area systems, including the cloud, use a mix of both approaches.
@@ -37,7 +37,16 @@ It is possible to achieve a practical compromise between consistency and availab
 * Soft state
 * Eventually consistent
 
+### EXT (not in this last paper) 5142 first slide deck
+*FLP* - A theorem that says it is impossible to guarantee "live" fault-tolerance in asynchronous systems (here, "live" ≡ certain to make progress)
 *Soft state* and *eventual consistency* are techniques that work well in the presence of partitions and thus promote availability.
+
+The cloud is "inconsistent by design" in order to overcome availability
+
+### *aaS
+*Infrastructure as a Service* - cloud vendor rents you some hardware (e.g. EC2)
+*Software as a Service* - cloud vendor runs some software that you use remotely (e.g. salesforce.com)
+*Platform as a Service* - cloud vendor creates a sophisticated platform (typically a software environment) and runs your custom solution elastically (e.g. Heroku)
 
 In practical modern implementations, partitions are rare and we have almost perfect availability and consistency.
 
