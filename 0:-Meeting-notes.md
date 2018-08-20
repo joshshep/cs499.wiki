@@ -11,18 +11,18 @@
 * BASE vs ACID ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IX%20-%20BASE%20versus%20ACID.pdf))
   * ACID - A model for correct behavior of databases
   * BASE -  goal is to promote rapid responses (increase concurrency; decrease rigidity)
+* Google ([architecture](http://infolab.stanford.edu/~backrub/google.html)): [PageRank](http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf)
+* [Paxos Made Simple](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
+* [TAO: Facebook's Distributed Data Store for the Social Graph](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
+* MapReduce: "Functional" computing for big datasets. Hadoop implementation
+* [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
 * CAP theorem vs FLP theorem
 * [Derecho](http://www.cs.cornell.edu/ken/derecho.pdf)
-* Gossip
-* [Paxos Made Simple](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
-* [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
-* MapReduce: "Functional" computing for big datasets. Hadoop implementation
 * [Google File System](https://static.googleusercontent.com/media/research.google.com/en//archive/gfs-sosp2003.pdf)
 * BigTable
-* [TAO: Facebook's Distributed Data Store for the Social Graph](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 * [End-to-end system design](https://dl.acm.org/citation.cfm?id=357402)
 * Elasticsearch
-* Google ([architecture](http://infolab.stanford.edu/~backrub/google.html)): [PageRank](http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf)
+* Gossip
 
 ## August 15th, 2018
 ### Pre-meeting discussion points
