@@ -50,7 +50,7 @@ The cloud is "inconsistent by design" in order to overcome availability
 
 In practical modern implementations, partitions are rare and we have almost perfect availability and consistency.
 
-CAP criticism: [blog](http://dbmsmusings.blogspot.com/2010/04/problems-with-cap-and-yahoos-little.html) || [paper](http://cs-www.cs.yale.edu/homes/dna/papers/abadi-pacelc.pdf)
+# CAP criticism: [blog](http://dbmsmusings.blogspot.com/2010/04/problems-with-cap-and-yahoos-little.html) || [paper](http://cs-www.cs.yale.edu/homes/dna/papers/abadi-pacelc.pdf)
 
 
 [A Review of Experiences with Reliable Multicast](https://onlinelibrary.wiley.com/doi/pdf/10.1002/%28SICI%291097-024X%2819990725%2929%3A9%3C741%3A%3AAID-SPE259%3E3.0.CO%3B2-I)
