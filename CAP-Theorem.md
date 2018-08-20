@@ -56,7 +56,4 @@ In practical modern implementations, partitions are rare and we have almost perf
 [A Review of Experiences with Reliable Multicast](https://onlinelibrary.wiley.com/doi/pdf/10.1002/%28SICI%291097-024X%2819990725%2929%3A9%3C741%3A%3AAID-SPE259%3E3.0.CO%3B2-I)
 
 
-
-[Werner Vogel blog](https://www.allthingsdistributed.com/)
-
 [Trading Consistency for Availability in Distributed Systems](https://ecommons.cornell.edu/handle/1813/7235)
