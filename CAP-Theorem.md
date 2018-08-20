@@ -25,7 +25,7 @@ If no clocks are available, it is impossible to provide consistent data even all
 ### Partially synchronous models
 It is possible to achieve a practical compromise between consistency and availability. So most real-world systems settle for returning most of the data, most of the time.
 
-[CAP Twelve Years Later: How the "Rules" Have Changed](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed) - Eric Brewer (2012)
+# [CAP Twelve Years Later: How the "Rules" Have Changed](https://www.infoq.com/articles/cap-twelve-years-later-how-the-rules-have-changed) - Eric Brewer (2012)
 
 ### ACID vs. BASE (opposites)
 * ACID properties focus on consistency and are the traditional approach of databases
