@@ -1,6 +1,7 @@
 ## August 20th, 2018
 ### Pre-meeting discussion points
 * [Birman's CS 5412 (cloud computing) slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/Syllabus.htm)
+* CAP vs FLP
 * Derecho
 * Gossip
 * Distributed hash tables (key-value store) ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IV%20-%20Overlay%20Networks.pdf)) - Dynamo
