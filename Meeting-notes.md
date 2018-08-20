@@ -16,8 +16,8 @@
 * Find Birman's slides
 * Wrap up consistencies
 * Skim through topics & pick-and-choose
-  * Ken
-  * Vogels
+  * Ken's blog
+  * Vogels' blog
   * Ken's class
 
 
