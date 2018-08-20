@@ -12,7 +12,7 @@
 * CAP theorem vs FLP theorem
 * [Derecho](http://www.cs.cornell.edu/ken/derecho.pdf)
 * Gossip
-* PAXOS
+* [Paxos Made Simple](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
 * [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
 * MapReduce: "Functional" computing for big datasets
 * Google File System
