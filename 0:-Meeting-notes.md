@@ -1,16 +1,13 @@
 ## August 20th, 2018
 ### Pre-meeting discussion points
 * [Birman's CS 5412 (cloud computing) slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/Syllabus.htm)
+* Distributed hash tables (key-value store) ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IV%20-%20Overlay%20Networks.pdf)) - Dynamo
+  * Content Addressable Network (CAN) - Cartesian grid
+  * Chord - binary search along ring
+* BASE vs ACID ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IX%20-%20BASE%20versus%20ACID.pdf))
 * CAP vs FLP
 * Derecho
 * Gossip
-* Distributed hash tables (key-value store) ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IV%20-%20Overlay%20Networks.pdf)) - Dynamo
-  * CAN
-  * Chord
-  * Kelips
-  * Pastry
-* BASE vs ACID ([slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/slides/IX%20-%20BASE%20versus%20ACID.pdf))
-* FLP
 * PAXOS
 * [Hogwild - Parallelizing SGD](https://arxiv.org/pdf/1106.5730.pdf)
 * MapReduce: "Functional" computing for big datasets
@@ -19,7 +16,7 @@
 * Dynamo: Amazon's shopping cart (version of Chord)
   * [Vogels' blog about dynamo](https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html)
   * [Dynamo: Amazon's Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
-* TAO: Facebook's Distributed Data Store for the Social Graph
+* [TAO: Facebook's Distributed Data Store for the Social Graph](https://www.usenix.org/system/files/conference/atc13/atc13-bronson.pdf)
 * [End-to-end](https://dl.acm.org/citation.cfm?id=357402)
 * Elasticsearch
 * Google ([architecture](http://infolab.stanford.edu/~backrub/google.html)): [PageRank](http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf)
