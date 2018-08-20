@@ -16,8 +16,8 @@
 * Dynamo
 * [End-to-end](https://dl.acm.org/citation.cfm?id=357402)
 * Elasticsearch
-* [PageRank](http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf)
-* [The Anatomy of a Large-Scale Hypertextual Web Search Engine](http://infolab.stanford.edu/~backrub/google.html)
+* Google ([architecture](http://infolab.stanford.edu/~backrub/google.html)): [PageRank](http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf)
+
 ## August 15th, 2018
 ### Pre-meeting discussion points
 * Snapshots not working in Zotero?
