@@ -17,6 +17,8 @@
 * Google File System
 * BigTable
 * Dynamo: Amazon's shopping cart (version of Chord)
+  * [Vogels' blog about dynamo](https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html)
+  * [Dynamo: Amazon's Highly Available Key-value Store](https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf)
 * TAO: Facebook's Distributed Data Store for the Social Graph
 * [End-to-end](https://dl.acm.org/citation.cfm?id=357402)
 * Elasticsearch
