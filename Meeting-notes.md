@@ -1,7 +1,7 @@
 ## August 20th, 2018
 ### Pre-meeting discussion points
 * Derecho
-* 
+* [Birman's CS 5412 (cloud computing) slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/Syllabus.htm)
 
 ## August 15th, 2018
 ### Pre-meeting discussion points
