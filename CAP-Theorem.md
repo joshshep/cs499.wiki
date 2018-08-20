@@ -1,4 +1,4 @@
-[Brewer's conjecture and the feasibility of consistent, available, partition-tolerant web services (2002)](https://dl.acm.org/citation.cfm?id=564601)
+#[Brewer's conjecture and the feasibility of consistent, available, partition-tolerant web services (2002)](https://dl.acm.org/citation.cfm?id=564601)
 
 It is impossible for a web service to provide the following guarantees:
 * Consistency (i.e. equivalence to having a single up-to-date copy of the data)
