@@ -1,1 +1,1 @@
-t
+[Werner Vogels blog posts](https://www.allthingsdistributed.com/archives.html)
