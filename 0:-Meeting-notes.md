@@ -44,6 +44,8 @@
   * farming out
   * total ordering of failures
 * End-to-end: app-level (middleware handles) should handle some stuff, udp has checksum
+* ACM survey in data science
+* bimodal multicast
 
 ## August 15th, 2018
 ### Pre-meeting discussion points
