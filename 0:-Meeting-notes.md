@@ -33,7 +33,7 @@
   * spe - software practice and experience
   * acm csur - 
 * ch 21
-* bibtex in zotero
+* bibtex(?-like) in zotero
 * maybe start the write up after Amazon?
 * AI is huge
 * Hogwild is important
