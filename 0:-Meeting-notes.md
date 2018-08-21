@@ -35,8 +35,8 @@
 * ch 21
 * bibtex(?-like) in zotero
 * maybe start the write up after Amazon?
-* Many topics in AI
-* Hogwild is important
+* Many interesting topics in AI
+  * Hogwild is important
 * MIT barbara liscob - castro, practical byzantine fault tolerance
 * deterlab - malware in the wild, 4k nodes, gridstat simulated there (emulation)
   * input ns3 - generate random topologies (simulation)
