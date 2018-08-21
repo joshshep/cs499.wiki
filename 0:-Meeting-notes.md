@@ -46,6 +46,8 @@
 * End-to-end: app-level (middleware handles) should handle some stuff, udp has checksum
 * ACM survey in data science
 * bimodal multicast paper
+* 1/4 - 1/3 of time on consistencies
+* deterlab
 
 ## August 15th, 2018
 ### Pre-meeting discussion points
