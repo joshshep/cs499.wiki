@@ -30,6 +30,22 @@
 * understandable consensus
 * Birman's gossip paper - have to hear from everyone, bimodal multicast
   * tocs - transactions on computing systems (spend an afternoon in 2 weeks)
+  * spe - software practice and experience
+  * acm csur - 
+* ch 21
+* bibtex in zotero
+* maybe start the write up after Amazon?
+* AI is huge
+* Hogwild is important
+* MIT barbara liscob - castro, practical byzantine fault tolerance
+* deterlab - malware in the wild, 4k nodes, gridstat simulated there (emulation)
+  * input ns3 - generate random topologies (simulation)
+* virtual synchrony
+  * farming out
+  * total ordering of failures
+* ebn
+
+
 
 ## August 15th, 2018
 ### Pre-meeting discussion points
