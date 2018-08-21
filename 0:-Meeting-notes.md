@@ -35,7 +35,7 @@
 * ch 21
 * bibtex(?-like) in zotero
 * maybe start the write up after Amazon?
-* AI is huge
+* Many topics in AI
 * Hogwild is important
 * MIT barbara liscob - castro, practical byzantine fault tolerance
 * deterlab - malware in the wild, 4k nodes, gridstat simulated there (emulation)
@@ -45,7 +45,6 @@
   * total ordering of failures
 * app-level (middleware handles) should handle some stuff, udp has checksum
 
-(ebn)
 ## August 15th, 2018
 ### Pre-meeting discussion points
 * Snapshots not working in Zotero?
