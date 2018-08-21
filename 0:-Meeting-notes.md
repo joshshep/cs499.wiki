@@ -43,10 +43,9 @@
 * virtual synchrony
   * farming out
   * total ordering of failures
-* ebn
+* app-level (middleware handles) should handle some stuff, udp has checksum
 
-
-
+(ebn)
 ## August 15th, 2018
 ### Pre-meeting discussion points
 * Snapshots not working in Zotero?
