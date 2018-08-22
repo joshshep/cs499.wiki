@@ -1,7 +1,7 @@
 ## August 22nd, 2018
 ### Pre-meeting 
 * [Scaling Memcache at Facebook](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
-  * TCP vs UDP
+  * TCP vs UDP (writes vs reads)
 * Key-value stores
   * Amazon.com 
     * Dynamo (optimized for write heavy workload)
@@ -15,7 +15,9 @@
   * TAO vs memcache
     * TAO's graph data model allows for nodes to be identified by persistent identifiers
     * TAO takes responsibility for persistence
-* [mcrouter](https://code.fb.com/web/introducing-mcrouter-a-memcached-protocol-router-for-scaling-memcached-deployments/)
+* [mcrouter](https://code.fb.com/web/introducing-mcrouter-a-memcached-protocol-router-for-scaling-memcached-deployments/) (memcached proxy)
+  * To a client, mcrouter looks like a memcached server
+  * To a server, mcrouter looks like a normal memcached client
 * TAO
 * [deterlab](http://deter-project.org/about_deterlab)
 * birman's gossip paper
