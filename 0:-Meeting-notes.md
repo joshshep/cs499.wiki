@@ -1,5 +1,6 @@
 ## August 22nd, 2018
 ### Pre-meeting 
+* data science survey
 * [Scaling Memcache at Facebook](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
   * TCP vs UDP (writes vs reads)
 * Key-value stores
@@ -19,9 +20,8 @@
   * To a client, mcrouter looks like a memcached server
   * To a server, mcrouter looks like a normal memcached client
 * [deterlab](http://deter-project.org/about_deterlab)
-* paxos
-* data science survey
 * next
+  * paxos
   * Hogwild
   *Distributed Parallel Inference on Large Factor Graphs
   * ?wrath? on paxos
