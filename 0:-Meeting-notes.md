@@ -1,6 +1,7 @@
 ## August 22nd, 2018
 ### Pre-meeting 
 * [Scaling Memcache at Facebook](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
+  * TCP vs UDP
 * TAO
 * deterlab
 * birman's gossip paper
