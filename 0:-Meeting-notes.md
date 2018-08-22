@@ -22,7 +22,7 @@
 * [deterlab](http://deter-project.org/about_deterlab)
 * next
   * paxos
-  * ?wrath? on paxos
+  * raft on paxos
   * ML
     * Hogwild
     * Distributed Parallel Inference on Large Factor Graphs
