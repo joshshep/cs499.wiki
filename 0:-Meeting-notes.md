@@ -1,3 +1,11 @@
+## August 22nd, 2018
+### Pre-meeting 
+* deterlab
+* TAO
+* birman's gossip paper
+* wrath on paxos
+* data science survey
+
 ## August 20th, 2018
 ### Pre-meeting discussion points
 * [Birman's CS 5412 (cloud computing) slides](http://www.cs.cornell.edu/courses/cs5412/2016sp/Syllabus.htm)
