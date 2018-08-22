@@ -34,7 +34,7 @@ Library for coordinating distributed actions.
 * data science = statistics + informatics + computing + communication + sociology + management | data + environment + thinking
 * 7.1. Data Scientists in a Sexy Profession
 
-## deterlab
+## DeterLab
 *
 
 
