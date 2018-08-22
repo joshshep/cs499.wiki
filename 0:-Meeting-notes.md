@@ -1,7 +1,8 @@
 ## August 22nd, 2018
 ### Pre-meeting 
-* deterlab
+* [Scaling Memcache at Facebook](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
 * TAO
+* deterlab
 * birman's gossip paper
 * wrath on paxos
 * data science survey
