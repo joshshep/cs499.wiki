@@ -2,6 +2,22 @@
 ### Pre-meeting 
 * [Scaling Memcache at Facebook](https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf)
   * TCP vs UDP
+* Key-value stores
+  * Amazon.com 
+    * Dynamo (optimized for write heavy workload)
+  * LinkedIn
+    * Project Voldemort (inspired by Dynamo)
+  * Github, Digg, Blizzard
+    * Redis
+  * Twitter, Zynga 
+    * memcached (simpler design)
+  * Apache Cassandra
+  * TAO vs memcache
+    * TAO's graph data model allows for nodes to be identified by persistent identifiers
+    * TAO takes responsibility for persistence
+* mcrouter
+
+
 * TAO
 * deterlab
 * birman's gossip paper
