@@ -16,8 +16,6 @@
     * TAO's graph data model allows for nodes to be identified by persistent identifiers
     * TAO takes responsibility for persistence
 * mcrouter
-
-
 * TAO
 * deterlab
 * birman's gossip paper
