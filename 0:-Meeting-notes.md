@@ -23,7 +23,7 @@
 * next
   * paxos
   * Hogwild
-  *Distributed Parallel Inference on Large Factor Graphs
+  * Distributed Parallel Inference on Large Factor Graphs
   * ?wrath? on paxos
   * Birman
     * Bimodal Multicast
