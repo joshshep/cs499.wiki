@@ -22,3 +22,18 @@ Library for coordinating distributed actions.
 
 ## [Hogwild!: A Lock-Free Approach to Parallelizing Stochastic Gradient Descent (pdf)](https://arxiv.org/pdf/1106.5730.pdf)
 
+## Memcached
+* Separate cache and persistent storage systems (allows for independent scaling) (in memory)
+* importance of monitoring/debugging vs performance
+* stateful components are more operationally complex than stateless
+* prioritize gradual rollout of new features even if it means temporary heterogeneity
+* simplicity
+
+## data science
+*
+
+## deterlab
+*
+
+
+
