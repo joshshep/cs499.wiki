@@ -17,7 +17,7 @@
     * TAO takes responsibility for persistence
 * [mcrouter](https://code.fb.com/web/introducing-mcrouter-a-memcached-protocol-router-for-scaling-memcached-deployments/)
 * TAO
-* deterlab
+* [deterlab](http://deter-project.org/about_deterlab)
 * birman's gossip paper
 * wrath on paxos
 * data science survey
