@@ -23,7 +23,7 @@
 * data science survey
 * next
   * Hogwild
-  
+  *Distributed Parallel Inference on Large Factor Graphs
   * ?wrath? on paxos
   * Birman
     * Bimodal Multicast
