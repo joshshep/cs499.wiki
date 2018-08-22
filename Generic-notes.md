@@ -30,7 +30,9 @@ Library for coordinating distributed actions.
 * simplicity
 
 ## data science
-*
+* 3.2. Data Initiatives by Governments
+* data science = statistics + informatics + computing + communication + sociology + management | data + environment + thinking
+* 7.1. Data Scientists in a Sexy Profession
 
 ## deterlab
 *
