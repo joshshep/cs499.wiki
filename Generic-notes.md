@@ -29,7 +29,7 @@ Library for coordinating distributed actions.
 * prioritize gradual rollout of new features even if it means temporary heterogeneity
 * simplicity
 
-## data science
+## data science survey (??)
 * 3.2. Data Initiatives by Governments
 * data science = statistics + informatics + computing + communication + sociology + management | data + environment + thinking
 * 7.1. Data Scientists in a Sexy Profession
