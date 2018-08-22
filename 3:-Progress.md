@@ -8,4 +8,4 @@
 
 ### Aug 22 (5 hours)
 * McRouter
-* Data Science Survey
+* Data Science CSUR oct2017
