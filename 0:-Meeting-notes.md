@@ -27,8 +27,9 @@
     * Hogwild
     * Distributed Parallel Inference on Large Factor Graphs
   * Birman
-    * Bimodal Multicast
     * A Review of Experiences With Reliable Multicast
+    * Bimodal Multicast
+    
 
 ### Post-meeting
 * RDMA
