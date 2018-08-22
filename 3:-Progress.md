@@ -1,6 +1,6 @@
 ## Topics covered
 
-### Aug 21 (5 hours)
+### Aug 21 (*5 hours*)
 * Paxos
 * deterlab
 * DHT Implementations
