@@ -1,7 +1,6 @@
 ## Topics covered
 
 ### Aug 21 (*8 hours*)
-* Paxos
 * deterlab
 * DHT Implementations
 * Memcache / Facebook's memcached / TAO
