@@ -34,6 +34,8 @@
 ### Post-meeting
 * RDMA
 * check year of papers/posts
+* how does this wrap into consistency
+* who uses which consistency and why?
 
 
 ## August 20th, 2018
