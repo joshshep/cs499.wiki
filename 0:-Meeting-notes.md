@@ -22,9 +22,10 @@
 * [deterlab](http://deter-project.org/about_deterlab)
 * next
   * paxos
-  * Hogwild
-  * Distributed Parallel Inference on Large Factor Graphs
   * ?wrath? on paxos
+  * ML
+    * Hogwild
+    * Distributed Parallel Inference on Large Factor Graphs
   * Birman
     * Bimodal Multicast
     * A Review of Experiences With Reliable Multicast
