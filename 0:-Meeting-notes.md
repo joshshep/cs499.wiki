@@ -15,7 +15,7 @@
   * TAO vs memcache
     * TAO's graph data model allows for nodes to be identified by persistent identifiers
     * TAO takes responsibility for persistence
-* mcrouter
+* [mcrouter](https://code.fb.com/web/introducing-mcrouter-a-memcached-protocol-router-for-scaling-memcached-deployments/)
 * TAO
 * deterlab
 * birman's gossip paper
