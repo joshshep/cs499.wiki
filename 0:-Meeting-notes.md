@@ -31,7 +31,8 @@
     * A Review of Experiences With Reliable Multicast
 
 ### Post-meeting
-* 
+* RDMA
+* check year of papers/posts
 
 
 ## August 20th, 2018
