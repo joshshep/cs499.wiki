@@ -18,11 +18,18 @@
 * [mcrouter](https://code.fb.com/web/introducing-mcrouter-a-memcached-protocol-router-for-scaling-memcached-deployments/) (memcached proxy)
   * To a client, mcrouter looks like a memcached server
   * To a server, mcrouter looks like a normal memcached client
-* TAO
 * [deterlab](http://deter-project.org/about_deterlab)
-* birman's gossip paper
-* wrath on paxos
+* paxos
 * data science survey
+* next
+  * Hogwild
+  
+  * ?wrath? on paxos
+  * Birman
+    * Bimodal Multicast
+    * A Review of Experiences With Reliable Multicast
+  
+
 
 ## August 20th, 2018
 ### Pre-meeting discussion points
