@@ -40,6 +40,7 @@ Library for coordinating distributed actions.
 * heartbeat timeout
 * easier to understand than paxos
 
-
+## paxos
+* it's complicated (maybe) because it derives from the single decision base case
 
 
