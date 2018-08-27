@@ -5,8 +5,6 @@
   * [paper (2014)](https://ramcloud.stanford.edu/wiki/download/attachments/11370504/raft.pdf)
   * [website](https://raft.github.io/)
   * [interactive demo](http://thesecretlivesofdata.com/raft/)
-    * randomized election timeout
-    * heartbeat timeout
 * [paxos (2001)](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
 * [Distributed Parallel Inference on Large Factor Graphs (2009)](http://www.cs.cmu.edu/~ylow/paraml_uai2009.pdf)
   * [embarrassingly parallel](https://en.wikipedia.org/wiki/Embarrassingly_parallel)
