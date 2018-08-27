@@ -24,7 +24,7 @@
 ### Post
 * dcblocks - coordination platform from scratch. extensible and managed (not unlike raft), adaptive (look for benign failures and nastier ones). needs to be cyber and physically aware
 * read master's thesis on dcblocks
-* Birman's blog 
+* find/read Birman's blog on paxos
 
 
 ## August 22nd, 2018
