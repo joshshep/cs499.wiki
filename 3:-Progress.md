@@ -1,11 +1,12 @@
 ## Topics covered
-### Aug 27 (* hours*)
-* .
-* .
+### Aug 27 (*8 hours*)
+* jepsen
+* review of reliable multicasts
+* pbcast
 
-### Aug 23 (* hours*)
-* .
-* .
+### Aug 23 (*8 hours*)
+* paxos
+* raft
 
 ### Aug 22 (*5 hours*)
 * Memcached / McRouter
