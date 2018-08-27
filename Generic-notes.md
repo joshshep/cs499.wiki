@@ -45,3 +45,13 @@ Library for coordinating distributed actions.
 
 *virtual synchrony* - Each message is delivered to all the group members, in the identical order, and this is true even when two messages are transmitted simultaneously by different senders
 
+## pbcast
+* Optimistic dissemination protocol - use unreliable multicast primitive (e.g., IP multicast)
+* 
+
+## pbcast to process group satisfies:
+* *atomicity* - all or nothing (practically: almost all or almost none)
+* *throughput stability* - variation in throughput is low in comparison to typical multicast rates
+* *ordering* - messages are ordering in FIFO on per-sender basis. Allows for stronger orderings to be layered over (e.g., total ordering)
+* *multicast stability* 
+* *scalability* - costs are constant or grow slowing with network size. throughput variation grows slowly as well
