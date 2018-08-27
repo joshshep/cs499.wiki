@@ -1,10 +1,10 @@
 ## Topics covered
 ### Aug 27 (*8 hours*)
-* jepsen
 * review of reliable multicasts
 * pbcast
 
-### Aug 23 (*8 hours*)
+### Aug 23-24 (*16 hours*)
+* jepsen
 * paxos
 * raft
 
