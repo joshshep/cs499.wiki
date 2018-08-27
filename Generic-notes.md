@@ -50,6 +50,7 @@ Library for coordinating distributed actions.
 * 
 
 *hard failures* - crash failures or network partitionings
+
 *soft failures* - failure to receive a message that was correctly delivered (probably because of buffer overflow)
 
 ## pbcast to process group satisfies:
