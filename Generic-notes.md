@@ -49,9 +49,13 @@ Library for coordinating distributed actions.
 * Optimistic dissemination protocol - use unreliable multicast primitive (e.g., IP multicast)
 * 
 
+*hard failures* - crash failures or network partitionings
+*soft failures* - failure to receive a message that was correctly delivered (probably because of buffer overflow)
+
 ## pbcast to process group satisfies:
 * *atomicity* - all or nothing (practically: almost all or almost none)
 * *throughput stability* - variation in throughput is low in comparison to typical multicast rates
 * *ordering* - messages are ordering in FIFO on per-sender basis. Allows for stronger orderings to be layered over (e.g., total ordering)
-* *multicast stability* 
+* *multicast stability* - detect stability of messages. stable messages can be safely GC'd
+* *detection of lost messages* - processes that did not receive a message are informed (upcall)
 * *scalability* - costs are constant or grow slowing with network size. throughput variation grows slowly as well
