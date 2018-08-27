@@ -18,7 +18,7 @@
     * [Distributed Parallel Inference on Large Factor Graphs (2009)](http://www.cs.cmu.edu/~ylow/paraml_uai2009.pdf)
       * [embarrassingly parallel](https://en.wikipedia.org/wiki/Embarrassingly_parallel)
     * [Hogwild (2011)](https://arxiv.org/pdf/1106.5730.pdf)
-  * finish pbcast optimization
+  * finish pbcast optimizations
 
 ### Post
 * .
