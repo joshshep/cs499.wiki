@@ -3,7 +3,7 @@
 * paxos (raft)
 * Hogwild
 * Distributed Parallel Inference on Large Factor Graphs
-* A Review of Experiences With Reliable Multicast
+* [A Review of Experiences With Reliable Multicast (1999)](https://pdfs.semanticscholar.org/7c45/54d064128043897ea2226021f6fda4c64251.pdf)
 * Bimodal Multicast
 
 ### Post
