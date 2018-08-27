@@ -45,7 +45,11 @@ Library for coordinating distributed actions.
 
 *virtual synchrony* - Each message is delivered to all the group members, in the identical order, and this is true even when two messages are transmitted simultaneously by different senders
 
-## pbcast (rounds are run concurrently)
+## pbcast
+* A pbcast message can be visualized as a sort of frontier advancing through the network over a spanning tree. 
+* Each process first learns of the pbcast either during the initial multicast, or in rounds of gossip that occur over low-latency links between processes and their neighbors
+
+## pbcast rounds (run concurrently)
 * Optimistic dissemination protocol - use unreliable multicast primitive (e.g., IP multicast)
 * 2-phase anti-entropy protocol
   * randomly choose other members
@@ -58,6 +62,21 @@ Library for coordinating distributed actions.
 *hard failures* - crash failures or network partitionings
 
 *soft failures* - failure to receive a message that was correctly delivered (probably because of buffer overflow)
+
+## pbcast vs other gossip protocols
+* emphasize common suffix of msg histories (rather than prefix)
+  * when a msg is old enough, the protocol gives up and marks it as lost
+  * avoid unable to catch up due to transient failures
+  * avoid filling buffers
+
+## pbcast optimizations
+1. soft-failure detection
+2. round retransmission limit
+3. cyclic retransmissions
+4. most-recent-first retransmission
+5. independent numbering of rounds
+6. random graphs for scalability
+7. multicast for some retransmissions
 
 ## pbcast to process group satisfies:
 * *atomicity* - all or nothing (practically: almost all or almost none)
