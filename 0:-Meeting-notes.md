@@ -1,6 +1,6 @@
 ## August 27th, 2018
 ### Pre-meeting
-* paxos
+* [paxos](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
 * raft 
   * [wiki](https://en.wikipedia.org/wiki/Raft_(computer_science))
   * [paper](https://ramcloud.stanford.edu/wiki/download/attachments/11370504/raft.pdf)
