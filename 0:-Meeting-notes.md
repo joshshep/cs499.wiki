@@ -8,7 +8,10 @@
   * [summary](https://github.com/joshshep/cs499/blob/master/raft_summary.pdf)
 * [paxos (2001)](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
 * [A Review of Experiences With Reliable Multicast (1999)](https://pdfs.semanticscholar.org/7c45/54d064128043897ea2226021f6fda4c64251.pdf)
+  * applications: stock market, brokerage systems, air traffic control systems,
+  * multicast protocol styles: ip multicast, SRM, RMTP, virtual synchrony, pbcast
 * [Bimodal Multicast (1999)](https://www.cs.cornell.edu/courses/cs614/2003sp/papers/BHO99.pdf)
+  * Each process first learns of the pbcast either during the initial multicast, or in rounds of gossip that occur over low-latency links between processes and their neighbors
 * Jepsen and deterlab ([Jepsen: A framework for distributed systems verification, with fault injection](https://jepsen.io/analyses))
 * **next**
   * ML
