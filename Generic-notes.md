@@ -43,5 +43,5 @@ Library for coordinating distributed actions.
 ## paxos
 * it's complicated (maybe) because it derives from the single decision base case
 
-## virtual synchony - Each message is delivered to all the group members, in the identical order, and this is true even when two messages are transmitted simultaneously by different senders
+*virtual synchrony* - Each message is delivered to all the group members, in the identical order, and this is true even when two messages are transmitted simultaneously by different senders
 
