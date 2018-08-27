@@ -12,6 +12,7 @@
   * multicast protocol styles: ip multicast, SRM, RMTP, virtual synchrony, pbcast
 * [Bimodal Multicast (1999)](https://www.cs.cornell.edu/courses/cs614/2003sp/papers/BHO99.pdf)
   * Each process first learns of the pbcast either during the initial multicast, or in rounds of gossip that occur over low-latency links between processes and their neighbors
+  * atomicity, throughput stability, scalability, 
 * Jepsen and deterlab ([Jepsen: A framework for distributed systems verification, with fault injection](https://jepsen.io/analyses))
 * **next**
   * ML
