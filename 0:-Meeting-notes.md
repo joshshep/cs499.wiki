@@ -1,3 +1,14 @@
+## August 27th, 2018
+### Pre-meeting
+* paxos (raft)
+* Hogwild
+* Distributed Parallel Inference on Large Factor Graphs
+* A Review of Experiences With Reliable Multicast
+* Bimodal Multicast
+
+### Post
+* .
+
 ## August 22nd, 2018
 ### Pre-meeting 
 * data science survey
