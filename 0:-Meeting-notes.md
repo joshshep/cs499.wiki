@@ -7,13 +7,15 @@
   * [interactive demo](http://thesecretlivesofdata.com/raft/)
   * [summary](https://github.com/joshshep/cs499/blob/master/raft_summary.pdf)
 * [paxos (2001)](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
-* [Distributed Parallel Inference on Large Factor Graphs (2009)](http://www.cs.cmu.edu/~ylow/paraml_uai2009.pdf)
-  * [embarrassingly parallel](https://en.wikipedia.org/wiki/Embarrassingly_parallel)
-* [Hogwild (2011)](https://arxiv.org/pdf/1106.5730.pdf)
 * [A Review of Experiences With Reliable Multicast (1999)](https://pdfs.semanticscholar.org/7c45/54d064128043897ea2226021f6fda4c64251.pdf)
 * [Bimodal Multicast (1999)](https://www.cs.cornell.edu/courses/cs614/2003sp/papers/BHO99.pdf)
 * Jepsen and deterlab ([Jepsen: A framework for distributed systems verification, with fault injection](https://jepsen.io/analyses))
-
+* _next_
+  * ML
+    * [Distributed Parallel Inference on Large Factor Graphs (2009)](http://www.cs.cmu.edu/~ylow/paraml_uai2009.pdf)
+      * [embarrassingly parallel](https://en.wikipedia.org/wiki/Embarrassingly_parallel)
+    * [Hogwild (2011)](https://arxiv.org/pdf/1106.5730.pdf)
+  * finish pbcast optimization
 
 ### Post
 * .
