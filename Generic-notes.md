@@ -35,7 +35,7 @@ Library for coordinating distributed actions.
 * 7.1. Data Scientists in a Sexy Profession
 
 ## raft
-* equivalent to multi-paxos
+* equivalent to multi-paxos (multiple decisions)
 * randomized election timeout
 * heartbeat timeout
 * easier to understand than paxos
