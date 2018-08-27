@@ -45,9 +45,15 @@ Library for coordinating distributed actions.
 
 *virtual synchrony* - Each message is delivered to all the group members, in the identical order, and this is true even when two messages are transmitted simultaneously by different senders
 
-## pbcast
+## pbcast (rounds are run concurrently)
 * Optimistic dissemination protocol - use unreliable multicast primitive (e.g., IP multicast)
-* 
+* 2-phase anti-entropy protocol
+  * randomly choose other members
+  * send a summary of message histories to chosen members
+  * solicit copies of messages they discover they are lacking
+  * in order to: converge toward identical histories
+
+*anti-entropy* - protocols that detect and correct inconsistencies in a system by continuous gossiping
 
 *hard failures* - crash failures or network partitionings
 
