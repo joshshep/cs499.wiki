@@ -17,6 +17,8 @@
 * **next**
   * Vogels blog
   * Gravitational gossip
+  * tocs - transactions on computing systems (spend an afternoon in 2 weeks)
+  * spe - software practice and experience
   * ? Distributed parallel inference on large factor graphs (2009)
 
 ## August 27th, 2018
