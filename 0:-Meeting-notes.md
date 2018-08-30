@@ -4,7 +4,7 @@
   * deterlab focuses
     * concurrent experiment testbed resources (create large experimental environments)
     * library of tools/interfaces/datasets for security experiments
-    * Perform experimental research at scale and complexity representative of real world attacks
+    * perform experimental research at scale and complexity representative of real world attacks
     * simulate human behavior
   * jepsen focuses
     * failure modes
