@@ -1,5 +1,6 @@
 ## August 30th, 2018
 ### Pre-meeting
+* Write-up / conclude after internship (Nov 30th - Dec 14 (end finals week))
 * [deterlab](http://deter-project.org/about_deterlab) (security) vs [jepsen](https://jepsen.io/) (correctness)
   * deterlab focuses
     * concurrent experiment testbed resources (create large experimental environments)
