@@ -1,7 +1,7 @@
 ## August 30th, 2018
 ### Pre-meeting
 * DCBlocks
-* Graviational gossip
+* Gravitationalgossip
 * deterlab vs jepsen
 * Distributed parallel inference on large factor graphs
 * Birman's blogs on consensus
