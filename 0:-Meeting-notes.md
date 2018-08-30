@@ -18,7 +18,7 @@
   * [We're actually all engineers](http://thinkingaboutdistributedsystems.blogspot.com/2017/01/were-actually-all-engineers.html)
 * [Is it sensible to try to `` teach'' cloud computing? - Ken Birman](http://thinkingaboutdistributedsystems.blogspot.com/2017/03/is-it-possible-to-teach-cloud-computing.html)
 * **next**
-  * Gravitational gossip
+  * glance at gravitational gossip
   * tocs - transactions on computing systems (spend an afternoon in 2 weeks)
   * spe - software practice and experience
   * Vogels blog
