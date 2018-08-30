@@ -14,7 +14,7 @@
 * Hogwild (2011)
   * SGD without locks
 * Birman's blogs on consensus
-  * [The ultimate Paxos (and Atomic Multicast) protocol](The ultimate Paxos (and Atomic Multicast) protocol)
+  * [The ultimate Paxos (and Atomic Multicast) protocol (2017)](The ultimate Paxos (and Atomic Multicast) protocol)
 * **next**
   * Vogels blog
   * Gravitational gossip
