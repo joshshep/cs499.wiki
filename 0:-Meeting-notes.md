@@ -1,7 +1,6 @@
 ## August 30th, 2018
 ### Pre-meeting
 * DCBlocks
-* Gravitational gossip
 * [deterlab](http://deter-project.org/about_deterlab) (security) vs [jepsen](https://jepsen.io/) (correctness)
   * deterlab focuses
     * concurrent experiment testbed resources (create large experimental environments)
@@ -17,6 +16,7 @@
 * Birman's blogs on consensus
 * **next**
   * Vogels blog
+  * Gravitational gossip
   * ? Distributed parallel inference on large factor graphs (2009)
 
 ## August 27th, 2018
