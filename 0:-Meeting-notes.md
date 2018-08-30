@@ -22,7 +22,7 @@
   * tocs - transactions on computing systems (spend an afternoon in 2 weeks)
   * spe - software practice and experience
   * Vogels blog
-  * ? Distributed parallel inference on large factor graphs (2009)
+  * Distributed parallel inference on large factor graphs (2009)
 
 ## August 27th, 2018
 ### Pre-meeting
