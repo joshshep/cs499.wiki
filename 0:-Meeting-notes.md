@@ -1,6 +1,7 @@
 ## August 30th, 2018
 ### Pre-meeting
 * DCBlocks
+* Graviational gossip
 * 
 
 ## August 27th, 2018
