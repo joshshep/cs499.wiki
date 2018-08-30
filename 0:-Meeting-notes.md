@@ -32,7 +32,7 @@
 * read master's thesis on dcblocks
 * find/read Birman's blog on consensus
 * gravitational gossip (not necessarily now). find and skim abstract of paper
-* probabistic is important feature going forward
+* probabilistic is an important feature going forward
 * private cloud - users understanding the mapping from logical to physical could be useful
 * guard predicates. users become dependent on particular assumptions made about mapping
 * compare and contrast deterlab and jepsen
