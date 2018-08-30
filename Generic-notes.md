@@ -85,3 +85,12 @@ Library for coordinating distributed actions.
 * *multicast stability* - detect stability of messages. stable messages can be safely GC'd
 * *detection of lost messages* - processes that did not receive a message are informed (upcall)
 * *scalability* - costs are constant or grow slowing with network size. throughput variation grows slowly as well
+
+## Hogwild!
+* SGD is inherently sequential
+* SGD without locking
+* optimization problem is sparse (modify small parts of the decision variable) -> nearly optimal rate of convergence
+* near-linear speedup in number of processors
+* assume componentwise addition is atomic (compare-and-swap)
+* discovered accidentally
+
