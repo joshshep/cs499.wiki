@@ -10,7 +10,7 @@
     * failure modes
     * correctness (vs claims)
     * discover deadlocks, crashes, consistency violations, loss/corruption of records, crash-recovery issues
-* Hogwild (2011)
+* [Hogwild (2011)](https://arxiv.org/pdf/1106.5730.pdf)
   * SGD without locks
 * Birman's blogs on consensus
   * [The ultimate Paxos (and Atomic Multicast) protocol (2017)](http://thinkingaboutdistributedsystems.blogspot.com/2017/03/the-ultimate-paxos-and-atomic-multicast.html)
