@@ -3,8 +3,8 @@
 * DCBlocks
 * Gravitational gossip
 * deterlab vs jepsen
-* Distributed parallel inference on large factor graphs
-* Hogwild
+* Distributed parallel inference on large factor graphs (2009)
+* Hogwild (2011)
 * Birman's blogs on consensus
 
 ## August 27th, 2018
