@@ -2,7 +2,7 @@
 ### Pre-meeting
 * DCBlocks
 * Gravitational gossip
-* deterlab (security) vs jepsen (correctness)
+* [deterlab](http://deter-project.org/about_deterlab) (security) vs [jepsen](https://jepsen.io/) (correctness)
   * deterlab focuses
     * concurrent experiment testbed resources (create large experimental environments)
     * library of tools/interfaces/datasets for security experiments
