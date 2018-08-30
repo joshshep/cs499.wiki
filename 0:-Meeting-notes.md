@@ -15,12 +15,13 @@
   * SGD without locks
 * Birman's blogs on consensus
   * [The ultimate Paxos (and Atomic Multicast) protocol (2017)](http://thinkingaboutdistributedsystems.blogspot.com/2017/03/the-ultimate-paxos-and-atomic-multicast.html)
+  * [We're actually all engineers](http://thinkingaboutdistributedsystems.blogspot.com/2017/01/were-actually-all-engineers.html)
 * [Is it sensible to try to `` teach'' cloud computing? - Ken Birman](http://thinkingaboutdistributedsystems.blogspot.com/2017/03/is-it-possible-to-teach-cloud-computing.html)
 * **next**
-  * Vogels blog
   * Gravitational gossip
   * tocs - transactions on computing systems (spend an afternoon in 2 weeks)
   * spe - software practice and experience
+  * Vogels blog
   * ? Distributed parallel inference on large factor graphs (2009)
 
 ## August 27th, 2018
