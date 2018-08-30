@@ -1,6 +1,5 @@
 ## August 30th, 2018
 ### Pre-meeting
-* DCBlocks
 * [deterlab](http://deter-project.org/about_deterlab) (security) vs [jepsen](https://jepsen.io/) (correctness)
   * deterlab focuses
     * concurrent experiment testbed resources (create large experimental environments)
@@ -17,6 +16,7 @@
   * [The ultimate Paxos (and Atomic Multicast) protocol (2017)](http://thinkingaboutdistributedsystems.blogspot.com/2017/03/the-ultimate-paxos-and-atomic-multicast.html)
   * [We're actually all engineers](http://thinkingaboutdistributedsystems.blogspot.com/2017/01/were-actually-all-engineers.html)
 * [Is it sensible to try to `` teach'' cloud computing? - Ken Birman](http://thinkingaboutdistributedsystems.blogspot.com/2017/03/is-it-possible-to-teach-cloud-computing.html)
+* DCBlocks
 * **next**
   * glance at gravitational gossip
   * tocs - transactions on computing systems (spend an afternoon in 2 weeks)
