@@ -2,7 +2,16 @@
 ### Pre-meeting
 * DCBlocks
 * Gravitational gossip
-* deterlab vs jepsen
+* deterlab (security) vs jepsen (correctness)
+  * deterlab focuses
+    * concurrent experiment testbed resources (create large experimental environments)
+    * library of tools/interfaces/datasets for security experiments
+    * Perform experimental research at scale and complexity representative of real world attacks
+    * simulate human behavior
+  * jepsen focuses
+    * failure modes
+    * correctness (vs claims)
+    * discover deadlocks, crashes, consistency violations, loss/corruption of records, crash-recovery issues
 * Hogwild (2011)
   * SGD without locks
 * Birman's blogs on consensus
