@@ -4,6 +4,7 @@
 * Gravitational gossip
 * deterlab vs jepsen
 * Distributed parallel inference on large factor graphs
+* Hogwild
 * Birman's blogs on consensus
 
 ## August 27th, 2018
