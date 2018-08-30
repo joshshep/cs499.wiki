@@ -1,3 +1,8 @@
+## August 30th, 2018
+### Pre-meeting
+* DCBlocks
+* 
+
 ## August 27th, 2018
 ### Pre-meeting
 * raft 
