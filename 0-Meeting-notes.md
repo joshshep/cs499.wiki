@@ -17,10 +17,16 @@
 * Birman's blogs on consensus
   * [The ultimate Paxos (and Atomic Multicast) protocol (2017)](http://thinkingaboutdistributedsystems.blogspot.com/2017/03/the-ultimate-paxos-and-atomic-multicast.html)
   * [We're actually all engineers](http://thinkingaboutdistributedsystems.blogspot.com/2017/01/were-actually-all-engineers.html)
+* ZooKeeper
+* [RIPQ - photo caching on flash Facebook](https://dl.acm.org/citation.cfm?id=2750510&CFID=993291238&CFTOKEN=88677145)
+* DHT RDMA
+  * [Microsoft’s FaRM](https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-dragojevic.pdf) 
+  * [HeRD](https://www.cs.cmu.edu/~akalia/doc/sigcomm14/herd_readable.pdf)
+  * [FASST](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/kalia)
+
 * [Is it sensible to try to `` teach'' cloud computing? - Ken Birman](http://thinkingaboutdistributedsystems.blogspot.com/2017/03/is-it-possible-to-teach-cloud-computing.html)
 * DCBlocks
 * **next**
-  * glance at gravitational gossip
   * tocs - transactions on computing systems (spend an afternoon in 2 weeks)
   * spe - software practice and experience
   * Vogels blog
