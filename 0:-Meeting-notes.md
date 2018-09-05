@@ -1,6 +1,6 @@
 ## September 5th, 2018
 ### Pre-meeting
-* Write-up: [Google Docs](https://docs.google.com/document/d/1OkHWusWIGQsHyYatAvdiFK4zLKLs5ln3ZO6JYIpTr_0/edit?usp=sharing)
+* Depth of write-up? [Google Docs](https://docs.google.com/document/d/1OkHWusWIGQsHyYatAvdiFK4zLKLs5ln3ZO6JYIpTr_0/edit?usp=sharing)
 * Conclude after internship (Nov 30th - Dec 14 (end finals week))
 * [deterlab](http://deter-project.org/about_deterlab) (security) vs [jepsen](https://jepsen.io/) (correctness)
   * deterlab focuses
