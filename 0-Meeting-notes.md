@@ -23,7 +23,6 @@
   * [Microsoft’s FaRM](https://www.usenix.org/system/files/conference/nsdi14/nsdi14-paper-dragojevic.pdf) 
   * [HeRD](https://www.cs.cmu.edu/~akalia/doc/sigcomm14/herd_readable.pdf)
   * [FASST](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/kalia)
-
 * [Is it sensible to try to `` teach'' cloud computing? - Ken Birman](http://thinkingaboutdistributedsystems.blogspot.com/2017/03/is-it-possible-to-teach-cloud-computing.html)
 * DCBlocks
 * **next**
