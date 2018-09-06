@@ -6,7 +6,7 @@
 ### Post
 * Birman's paper on "is CAP dead?"
 * book cited in DCBlock's thesis: 
-  * raynal - consensus or agreement on systems
+  * raynal - consensus or agreement on synchronous systems
 
 ## September 5th, 2018
 ### Pre-meeting
