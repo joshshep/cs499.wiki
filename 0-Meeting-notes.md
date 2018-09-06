@@ -1,3 +1,9 @@
+## September 6th, 2018
+### Pre-meeting
+* outline [Google Docs](https://docs.google.com/document/d/1OkHWusWIGQsHyYatAvdiFK4zLKLs5ln3ZO6JYIpTr_0/edit?usp=sharing)
+* [The CAP conjecture is dead. Now what? - Ken Birman](http://thinkingaboutdistributedsystems.blogspot.com/2017/03/the-cap-conjecture-is-dead-now-what.html)
+
+
 ## September 5th, 2018
 ### Pre-meeting
 * Depth of write-up? [Google Docs](https://docs.google.com/document/d/1OkHWusWIGQsHyYatAvdiFK4zLKLs5ln3ZO6JYIpTr_0/edit?usp=sharing)
