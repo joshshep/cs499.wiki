@@ -30,11 +30,14 @@
   * spe - software practice and experience
   * Vogels blog
   * [Distributed parallel inference on large factor graphs (2009)](http://www.cs.cmu.edu/~ylow/paraml_uai2009.pdf)
+
 ### Post
 * grid computing (crude proto cloud computing)
 * inside vs outside the datacenter (pushing to the edges)
 * maybe list extra consistencies
 * ~10 pages
+* Frederick brooks - the mythical man-month
+
 ## August 27th, 2018
 ### Pre-meeting
 * raft 
