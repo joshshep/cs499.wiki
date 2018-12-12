@@ -8,7 +8,8 @@
 * Sqs, Kinesis
 * RDS
 * redis - distributed cache (for deduping)
-* Chinese and governmental partitions and regions
+* Chinese, governmental, and untrusted partitions and regions
+* key rotation paradigms
 * Location transparency vs transparent remoting
 * Akka - fault tolerance, clustering design patterns
 * blueborne hacks
